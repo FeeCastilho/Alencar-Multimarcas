@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Produto — Alencar Multimarcas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="announce"><div class="announce__track" id="announceTrack"></div></div>
+
+<header class="site-header">
+  <div class="wrap header-main">
+    <div class="header-left">
+      <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Menu"></button>
+      <form class="header-search" onsubmit="return false">
+        <span class="js-ico" data-ico="search"></span>
+        <input type="search" placeholder="Buscar marca, produto, modelo...">
+      </form>
+    </div>
+    <a class="brand" href="index.html" aria-label="Alencar Multimarcas">
+      <img src="assets/logo.png" alt="Alencar Multimarcas">
+      <span class="brand__name"><b>ALENCAR</b><small>MULTIMARCAS</small></span>
+    </a>
+    <div class="header-actions">
+      <a class="icon-btn js-ico-btn" data-ico="user" href="#" aria-label="Conta"></a>
+      <a class="icon-btn js-ico-btn" data-ico="heart" href="#" aria-label="Favoritos"></a>
+      <button class="icon-btn js-cart-open js-ico-btn" data-ico="bag" aria-label="Sacola"><span class="badge js-cart-count">0</span></button>
+    </div>
+  </div>
+  <nav class="nav-bar">
+    <div class="wrap nav-row">
+      <a href="categoria.html?c=novidades" class="hot">Novidades</a>
+      <a href="categoria.html?c=masculino">Masculino</a>
+      <a href="categoria.html?c=feminino">Feminino</a>
+      <a href="categoria.html?c=tenis">Tênis</a>
+      <a href="categoria.html?c=selecoes">Seleções</a>
+      <a href="categoria.html?c=acessorios">Bonés &amp; Acessórios</a>
+      <a href="categoria.html?c=importados" class="hot">Importados</a>
+      <a href="categoria.html?c=kids">Kids</a>
+      <span class="nav-spacer"></span>
+      <span class="nav-tag js-ico-tag" data-ico="truck">Frete para <b>todo o Brasil</b></span>
+    </div>
+  </nav>
+</header>
+
+<main class="section wrap" style="padding-top:28px" id="pdpRoot">
+  <div class="crumbs" style="color:var(--text-mute)">
+    <a href="index.html">Início</a><span class="sep">/</span>
+    <a id="crumbCat" href="categoria.html">Categoria</a><span class="sep">/</span>
+    <span id="crumbName">Produto</span>
+  </div>
+
+  <div class="pdp" style="margin-top:22px">
+    <!-- Galeria -->
+    <div class="pdp-gallery">
+      <div class="pdp-thumbs" id="pdpThumbs"></div>
+      <div class="pdp-main" id="pdpMain"></div>
+    </div>
+
+    <!-- Info -->
+    <div class="pdp-info">
+      <div class="brand-line">
+        <span class="b" id="pBrand">Marca</span>
+        <button class="product__fav" style="position:static;width:42px;height:42px;background:var(--paper-2)" id="pFav" onclick="toggleFav(this)"></button>
+      </div>
+      <h1 id="pName">Produto</h1>
+      <div class="pdp-rate"><span class="stars" id="pStars">★★★★★</span> <span id="pRate">5.0</span> · <a href="#avaliacoes" style="border-bottom:1px solid var(--line)" id="pRev">0 avaliações</a> · <span style="color:var(--gold-deep);font-weight:700" id="pTag">IMPORTADO</span></div>
+
+      <div class="pdp-price">
+        <span class="now" id="pNow">R$ 0,00</span>
+        <span class="was" id="pWas"></span>
+        <span class="off" id="pOff"></span>
+      </div>
+      <p class="pdp-inst" id="pInst"></p>
+
+      <div class="pdp-block">
+        <div class="lbl"><span>Cor: <span id="colorName" style="color:var(--text-soft);font-weight:500"></span></span></div>
+        <div class="color-row" id="colorRow"></div>
+      </div>
+
+      <div class="pdp-block">
+        <div class="lbl"><span>Tamanho: <span id="sizeName" style="color:var(--text-soft);font-weight:500">selecione</span></span><a href="#">Tabela de medidas</a></div>
+        <div class="size-row" id="sizeRow"></div>
+        <p id="sizeErr" style="display:none;color:var(--red);font-size:13px;margin-top:10px;font-weight:600">Selecione um tamanho para continuar.</p>
+      </div>
+
+      <div class="pdp-actions">
+        <div class="qty"><button id="qMinus">−</button><span id="qVal">1</span><button id="qPlus">+</button></div>
+        <button class="btn btn--red btn--lg" style="flex:1" id="addBtn">Adicionar à sacola</button>
+      </div>
+      <button class="btn btn--dark btn--block btn--lg" style="margin-top:12px" id="buyBtn">Comprar agora</button>
+
+      <div class="pdp-trust">
+        <div class="row js-ico-trust" data-ico="globe"><span><b>Original &amp; Importado.</b> Autenticidade garantida pela curadoria Alencar.</span></div>
+        <div class="row js-ico-trust" data-ico="truck"><span><b>Frete para todo o Brasil.</b> Grátis em compras acima de R$ 399.</span></div>
+        <div class="row js-ico-trust" data-ico="card"><span><b>Até 10x sem juros.</b> Pix com desconto, cartão ou boleto.</span></div>
+        <div class="row js-ico-trust" data-ico="ret"><span><b>Troca fácil em 7 dias.</b> Sem complicação.</span></div>
+      </div>
+
+      <div style="margin-top:22px;background:var(--ink);color:var(--on-dark);border-radius:var(--radius-lg);padding:18px 20px;display:flex;gap:14px;align-items:center">
+        <span class="js-ico-wabox" style="color:#25d366"></span>
+        <div style="font-size:13.5px;line-height:1.5">Dúvida sobre tamanho ou disponibilidade?<br><a href="https://wa.me/5511999999999" target="_blank" rel="noopener" style="color:var(--gold-soft);font-weight:700">Fale no WhatsApp →</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Abas -->
+  <div class="pdp-tabs" id="avaliacoes">
+    <div class="tabs-head">
+      <button class="tab-btn on" data-tab="desc">Descrição</button>
+      <button class="tab-btn" data-tab="spec">Detalhes</button>
+      <button class="tab-btn" data-tab="ship">Entrega &amp; Trocas</button>
+    </div>
+    <div class="tab-panel on" data-panel="desc" id="panelDesc"></div>
+    <div class="tab-panel" data-panel="spec">
+      <table class="spec-table" id="specTable"></table>
+    </div>
+    <div class="tab-panel" data-panel="ship">
+      <p><b>Envio para todo o Brasil.</b> Despachamos em até 1 dia útil após a confirmação do pagamento. O prazo varia conforme a região e é calculado no carrinho com base no seu CEP.</p>
+      <p><b>Frete grátis</b> em pedidos acima de R$ 399. Abaixo disso, o valor aparece no checkout.</p>
+      <p><b>Trocas e devoluções:</b> você tem 7 dias corridos após o recebimento para solicitar troca ou devolução, com a peça sem uso e com etiqueta. Fale com a gente pelo WhatsApp que resolvemos rápido.</p>
+    </div>
+  </div>
+
+  <!-- Relacionados -->
+  <section class="section" style="padding-bottom:0">
+    <div class="section-head">
+      <div><span class="eyebrow">Combina com</span><h2>Você também vai gostar</h2></div>
+      <a href="categoria.html" class="link-more">Ver mais <span class="js-ico" data-ico="arrow"></span></a>
+    </div>
+    <div class="prod-grid" id="related"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-top">
+    <div class="footer-brand">
+      <a class="brand" href="index.html"><img src="assets/logo.png" alt="Alencar Multimarcas"><span class="brand__name"><b>ALENCAR</b><small>MULTIMARCAS</small></span></a>
+      <p>Multimarcas premium desde 2019. Original e importado, selecionado peça por peça, com envio para todo o Brasil.</p>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/alencar.multimarcas99/" target="_blank" rel="noopener" class="js-ico-btn" data-ico="insta" aria-label="Instagram"></a>
+        <a href="https://wa.me/5511999999999" target="_blank" rel="noopener" class="js-ico-btn" data-ico="wa" aria-label="WhatsApp"></a>
+      </div>
+    </div>
+    <div class="footer-col"><h4>Comprar</h4><ul>
+      <li><a href="categoria.html?c=masculino">Masculino</a></li>
+      <li><a href="categoria.html?c=feminino">Feminino</a></li>
+      <li><a href="categoria.html?c=tenis">Tênis</a></li>
+      <li><a href="categoria.html?c=selecoes">Seleções</a></li>
+      <li><a href="categoria.html?c=importados">Importados</a></li>
+      <li><a href="categoria.html?c=kids">Kids</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Ajuda</h4><ul>
+      <li><a href="#">Como comprar</a></li>
+      <li><a href="#">Trocas e devoluções</a></li>
+      <li><a href="#">Prazo de entrega</a></li>
+      <li><a href="#">Tabela de medidas</a></li>
+      <li><a href="#">Rastrear pedido</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Contato</h4><ul class="footer-contact">
+      <li class="js-ico-foot" data-ico="pin"><span>Rua Vicente Savi, 3<br>Jd. São Luiz — São Paulo/SP</span></li>
+      <li class="js-ico-foot" data-ico="phone"><span>WhatsApp e atendimento<br>Seg a Sáb</span></li>
+      <li class="js-ico-foot" data-ico="clock"><span>Loja física e online<br>Pedidos 24h pelo site</span></li>
+    </ul></div>
+  </div>
+  <div class="wrap footer-bottom">
+    <small>© 2026 Alencar Multimarcas · CNPJ 00.000.000/0001-00 · Todos os direitos reservados</small>
+    <div class="pay-row"><span class="pay-chip">PIX</span><span class="pay-chip">VISA</span><span class="pay-chip">MASTER</span><span class="pay-chip">ELO</span><span class="pay-chip">BOLETO</span></div>
+  </div>
+</footer>
+
+<div class="wa-float">
+  <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Vim%20pela%20loja%20e%20quero%20saber%20mais." target="_blank" rel="noopener" class="js-ico-wa"><span class="lbl">Fale conosco</span></a>
+</div>
+
+<div class="drawer-back" id="drawerBack"></div>
+<aside class="drawer" id="cartDrawer" aria-label="Sacola de compras">
+  <div class="drawer__head"><h3>Sua sacola</h3><button class="drawer__close" id="drawerClose" aria-label="Fechar"></button></div>
+  <div class="drawer__body" id="drawerBody"></div>
+  <div class="drawer__foot" id="drawerFoot"></div>
+</aside>
+
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu__head">
+    <a class="brand" href="index.html"><img src="assets/logo.png" alt=""><span class="brand__name"><b>ALENCAR</b><small>MULTIMARCAS</small></span></a>
+    <button class="drawer__close" id="mobileClose" style="color:#fff" aria-label="Fechar"></button>
+  </div>
+  <form class="m-search" onsubmit="return false"><span class="js-ico" data-ico="search"></span><input type="search" placeholder="Buscar..."></form>
+  <a class="m-link js-mobile-link" href="categoria.html?c=novidades">Novidades</a>
+  <a class="m-link js-mobile-link" href="categoria.html?c=masculino">Masculino</a>
+  <a class="m-link js-mobile-link" href="categoria.html?c=feminino">Feminino</a>
+  <a class="m-link js-mobile-link" href="categoria.html?c=tenis">Tênis</a>
+  <a class="m-link js-mobile-link" href="categoria.html?c=selecoes">Seleções</a>
+  <a class="m-link js-mobile-link" href="categoria.html?c=acessorios">Bonés &amp; Acessórios</a>
+  <a class="m-link js-mobile-link" href="categoria.html?c=importados">Importados</a>
+  <a class="m-link js-mobile-link" href="categoria.html?c=kids">Kids</a>
+</div>
+
+<script src="js/app.js"></script>
+<script>
+  document.querySelectorAll('.js-ico').forEach(el => el.innerHTML = ICON[el.dataset.ico] || '');
+  document.querySelectorAll('.js-ico-btn').forEach(el => el.insertAdjacentHTML('afterbegin', ICON[el.dataset.ico] || ''));
+  document.querySelectorAll('.js-ico-tag').forEach(el => el.insertAdjacentHTML('afterbegin', ICON[el.dataset.ico] || ''));
+  document.querySelectorAll('.js-ico-foot').forEach(el => el.insertAdjacentHTML('afterbegin', ICON[el.dataset.ico] || ''));
+  document.querySelectorAll('.js-ico-trust').forEach(el => el.insertAdjacentHTML('afterbegin', ICON[el.dataset.ico] || ''));
+  document.querySelector('#menuToggle').innerHTML = ICON.menu;
+  document.querySelector('#drawerClose').innerHTML = ICON.close;
+  document.querySelector('#mobileClose').innerHTML = ICON.close;
+  document.querySelector('.js-ico-wa').insertAdjacentHTML('afterbegin', ICON.wa);
+  document.querySelector('.js-ico-wabox').innerHTML = ICON.wa;
+  document.querySelector('#pFav').innerHTML = ICON.heart;
+  const annItems = ['<b>Original &amp; Importado</b>','Enviamos para <b>todo o Brasil</b>','Até <b>10x sem juros</b>','<b>+2.500 clientes</b> desde 2019','<b>Troca garantida</b> em 7 dias'];
+  const annHTML = annItems.map(t => `<span><span class="dot"></span> ${t}</span>`).join('');
+  document.getElementById('announceTrack').innerHTML = annHTML + annHTML;
+
+  const CAT_LABEL = { masculino:'Masculino', feminino:'Feminino', tenis:'Tênis', selecoes:'Seleções', acessorios:'Acessórios' };
+  const COLOR_LABEL = { '#111':'Preto','#fff':'Branco','#c8202e':'Vermelho','#0b1f4d':'Azul Marinho','#0a3d2a':'Verde','#0b6b3a':'Verde','#c6a049':'Dourado','#3a3226':'Caqui','#5a5347':'Cinza','#1b1b1b':'Preto','#4a4a4a':'Grafite','#8a1f2a':'Vinho','#caa':'Nude','#0b1f4d':'Marinho','#f7d716':'Amarelo','#f7d716':'Amarelo','#5a5347':'Cinza' };
+
+  const params = new URLSearchParams(location.search);
+  const p = byId(params.get('id')) || CATALOG[0];
+
+  // breadcrumb + título
+  document.getElementById('crumbCat').textContent = CAT_LABEL[p.cat] || 'Produtos';
+  document.getElementById('crumbCat').href = 'categoria.html?c=' + p.cat;
+  document.getElementById('crumbName').textContent = p.name;
+  document.getElementById('pBrand').textContent = p.brand;
+  document.getElementById('pName').textContent = p.name;
+  document.getElementById('pStars').textContent = stars(p.rate);
+  document.getElementById('pRate').textContent = p.rate.toFixed(1);
+  document.getElementById('pRev').textContent = p.rev + ' avaliações';
+  document.getElementById('pTag').textContent = p.tag;
+  document.getElementById('pNow').textContent = BRL(p.price);
+  document.title = p.brand + ' ' + p.name + ' — Alencar Multimarcas';
+  if (p.was) {
+    document.getElementById('pWas').textContent = BRL(p.was);
+    document.getElementById('pOff').textContent = '-' + off(p) + '%';
+  } else { document.getElementById('pWas').remove(); document.getElementById('pOff').remove(); }
+  document.getElementById('pInst').innerHTML = `À vista <b>${BRL(p.price*0.9)}</b> no Pix (10% off) · ou <b>10x de ${BRL(p.price/10)}</b> sem juros`;
+
+  // galeria
+  const views = ['Frente','Costas','Detalhe','No corpo'];
+  const main = document.getElementById('pdpMain');
+  const flagImport = p.flags.includes('import') ? '<span class="flag flag--import">Importado</span>' : (p.flags.includes('new') ? '<span class="flag flag--new">Novidade</span>' : '');
+  function setMain(i){ main.innerHTML = flagImport + phMarkup(p.ph + ' · ' + views[i]); }
+  setMain(0);
+  document.getElementById('pdpThumbs').innerHTML = views.map((v,i) =>
+    `<div class="pdp-thumb ${i===0?'on':''}" data-i="${i}">${phMarkup(p.ph)}</div>`).join('');
+  document.querySelectorAll('.pdp-thumb').forEach(t => t.addEventListener('click', () => {
+    document.querySelectorAll('.pdp-thumb').forEach(x=>x.classList.remove('on')); t.classList.add('on'); setMain(+t.dataset.i);
+  }));
+
+  // cores
+  let curColor = p.colors[0];
+  const colorRow = document.getElementById('colorRow');
+  colorRow.innerHTML = p.colors.map((c,i) => `<span class="color-dot ${i===0?'on':''}" data-c="${c}" style="background:${c}" title="${COLOR_LABEL[c]||'Cor'}"></span>`).join('');
+  document.getElementById('colorName').textContent = COLOR_LABEL[curColor] || '';
+  colorRow.querySelectorAll('.color-dot').forEach(d => d.addEventListener('click', () => {
+    colorRow.querySelectorAll('.color-dot').forEach(x=>x.classList.remove('on')); d.classList.add('on');
+    curColor = d.dataset.c; document.getElementById('colorName').textContent = COLOR_LABEL[curColor] || '';
+  }));
+
+  // tamanhos
+  let curSize = null;
+  const sizeRow = document.getElementById('sizeRow');
+  sizeRow.innerHTML = p.sizes.map(s => `<span class="size-box ${p.off.includes(s)?'off':''}" data-s="${s}">${s}</span>`).join('');
+  if (p.sizes.length === 1) { curSize = p.sizes[0]; sizeRow.firstElementChild.classList.add('on'); document.getElementById('sizeName').textContent = curSize; }
+  sizeRow.querySelectorAll('.size-box:not(.off)').forEach(b => b.addEventListener('click', () => {
+    sizeRow.querySelectorAll('.size-box').forEach(x=>x.classList.remove('on')); b.classList.add('on');
+    curSize = b.dataset.s; document.getElementById('sizeName').textContent = curSize; document.getElementById('sizeErr').style.display='none';
+  }));
+
+  // qty
+  let qty = 1;
+  document.getElementById('qMinus').addEventListener('click', () => { qty=Math.max(1,qty-1); document.getElementById('qVal').textContent=qty; });
+  document.getElementById('qPlus').addEventListener('click', () => { qty++; document.getElementById('qVal').textContent=qty; });
+
+  function tryAdd() {
+    if (!curSize) { document.getElementById('sizeErr').style.display='block'; document.querySelector('.pdp-block .size-row').scrollIntoView({block:'center'}); return false; }
+    addToCart(p.id, curSize, curColor, qty); return true;
+  }
+  document.getElementById('addBtn').addEventListener('click', tryAdd);
+  document.getElementById('buyBtn').addEventListener('click', () => { if (tryAdd()) setTimeout(()=>location.href='carrinho.html', 500); });
+
+  // abas
+  const descByCat = {
+    tenis:`Um tênis que entrega o que promete: conforto pra usar o dia todo e aquele caimento que fecha qualquer look. Cabedal bem-acabado, solado com bom amortecimento e a pegada premium que é a cara da Alencar.`,
+    masculino:`Peça versátil pra compor do casual ao mais arrumado. Tecido de qualidade, modelagem certeira e acabamento que você sente no toque. Original e selecionado pela curadoria Alencar.`,
+    feminino:`Modelagem que valoriza, tecido com bom caimento e aquele toque de sofisticação que faz diferença. Vai do trabalho ao happy hour sem esforço.`,
+    selecoes:`Vista as cores do Brasil com uma camisa de acabamento impecável. Tecido leve, respirável e estampa fiel. Perfeita pra torcer com estilo ou compor um look casual.`,
+    acessorios:`O detalhe que completa o visual. Acabamento premium, ajuste confortável e a autenticidade que só a Alencar garante.`,
+  };
+  document.getElementById('panelDesc').innerHTML = `<p>${descByCat[p.cat] || descByCat.masculino}</p><p>Produto <b>${p.tag.toLowerCase()}</b> com curadoria Alencar Multimarcas. Estoque limitado — quando esgota, pode demorar a voltar.</p>`;
+  document.getElementById('specTable').innerHTML = `
+    <tr><td>Marca</td><td>${p.brand}</td></tr>
+    <tr><td>Categoria</td><td>${CAT_LABEL[p.cat]||'—'}</td></tr>
+    <tr><td>Procedência</td><td>${p.tag}</td></tr>
+    <tr><td>Tamanhos disponíveis</td><td>${p.sizes.filter(s=>!p.off.includes(s)).join(', ')}</td></tr>
+    <tr><td>Cores</td><td>${p.colors.map(c=>COLOR_LABEL[c]||'Cor').filter((v,i,a)=>a.indexOf(v)===i).join(', ')}</td></tr>
+    <tr><td>Avaliação média</td><td>${p.rate.toFixed(1)} / 5 (${p.rev} avaliações)</td></tr>`;
+  document.querySelectorAll('.tab-btn').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('.tab-btn').forEach(x=>x.classList.remove('on')); b.classList.add('on');
+    document.querySelectorAll('.tab-panel').forEach(x=>x.classList.remove('on'));
+    document.querySelector(`.tab-panel[data-panel="${b.dataset.tab}"]`).classList.add('on');
+  }));
+
+  // relacionados
+  const rel = CATALOG.filter(x => x.id!==p.id && (x.cat===p.cat || x.brand===p.brand)).slice(0,4);
+  renderGrid('#related', rel.length ? rel : CATALOG.filter(x=>x.id!==p.id).slice(0,4));
+
+  window.scrollTo(0,0);
+</script>
+</body>
+</html>

@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Categoria — Alencar Multimarcas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="announce"><div class="announce__track" id="announceTrack"></div></div>
+
+<header class="site-header">
+  <div class="wrap header-main">
+    <div class="header-left">
+      <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Menu"></button>
+      <form class="header-search" onsubmit="return false">
+        <span class="js-ico" data-ico="search"></span>
+        <input type="search" placeholder="Buscar marca, produto, modelo...">
+      </form>
+    </div>
+    <a class="brand" href="index.html" aria-label="Alencar Multimarcas">
+      <img src="assets/logo.png" alt="Alencar Multimarcas">
+      <span class="brand__name"><b>ALENCAR</b><small>MULTIMARCAS</small></span>
+    </a>
+    <div class="header-actions">
+      <a class="icon-btn js-ico-btn" data-ico="user" href="#" aria-label="Conta"></a>
+      <a class="icon-btn js-ico-btn" data-ico="heart" href="#" aria-label="Favoritos"></a>
+      <button class="icon-btn js-cart-open js-ico-btn" data-ico="bag" aria-label="Sacola"><span class="badge js-cart-count">0</span></button>
+    </div>
+  </div>
+  <nav class="nav-bar">
+    <div class="wrap nav-row">
+      <a href="categoria.html?c=novidades" class="hot">Novidades</a>
+      <a href="categoria.html?c=masculino">Masculino</a>
+      <a href="categoria.html?c=feminino">Feminino</a>
+      <a href="categoria.html?c=tenis">Tênis</a>
+      <a href="categoria.html?c=selecoes">Seleções</a>
+      <a href="categoria.html?c=acessorios">Bonés &amp; Acessórios</a>
+      <a href="categoria.html?c=importados" class="hot">Importados</a>
+      <a href="categoria.html?c=kids">Kids</a>
+      <span class="nav-spacer"></span>
+      <span class="nav-tag js-ico-tag" data-ico="truck">Frete para <b>todo o Brasil</b></span>
+    </div>
+  </nav>
+</header>
+
+<!-- ===== Cabeçalho da categoria ===== -->
+<section class="page-hero">
+  <div class="page-hero__glow"></div>
+  <div class="wrap" style="position:relative;z-index:2">
+    <div class="crumbs">
+      <a href="index.html">Início</a><span class="sep">/</span><span id="crumbCat">Categoria</span>
+    </div>
+    <h1 id="catTitle">Categoria</h1>
+    <p id="catDesc">Seleção premium, original e importado — com envio para todo o Brasil.</p>
+  </div>
+</section>
+
+<!-- ===== Loja ===== -->
+<section class="section wrap" style="padding-top:36px">
+  <div class="shop-layout">
+    <!-- Filtros -->
+    <aside class="filters" id="filters">
+      <div class="filter-group">
+        <h4>Categoria</h4>
+        <label class="filter-opt"><input type="checkbox" class="f-cat" value="masculino"> Masculino <span class="count">6</span></label>
+        <label class="filter-opt"><input type="checkbox" class="f-cat" value="feminino"> Feminino <span class="count">3</span></label>
+        <label class="filter-opt"><input type="checkbox" class="f-cat" value="tenis"> Tênis <span class="count">3</span></label>
+        <label class="filter-opt"><input type="checkbox" class="f-cat" value="selecoes"> Seleções <span class="count">2</span></label>
+        <label class="filter-opt"><input type="checkbox" class="f-cat" value="acessorios"> Acessórios <span class="count">2</span></label>
+      </div>
+      <div class="filter-group">
+        <h4>Marca</h4>
+        <label class="filter-opt"><input type="checkbox" class="f-brand" value="Nike"> Nike</label>
+        <label class="filter-opt"><input type="checkbox" class="f-brand" value="Lacoste"> Lacoste</label>
+        <label class="filter-opt"><input type="checkbox" class="f-brand" value="Zara"> Zara</label>
+        <label class="filter-opt"><input type="checkbox" class="f-brand" value="CBF"> Seleção / CBF</label>
+        <label class="filter-opt"><input type="checkbox" class="f-brand" value="New Era"> New Era</label>
+      </div>
+      <div class="filter-group">
+        <h4>Tamanho</h4>
+        <div class="sizes-filter" id="sizeFilter">
+          <span class="size-pill" data-size="P">P</span>
+          <span class="size-pill" data-size="M">M</span>
+          <span class="size-pill" data-size="G">G</span>
+          <span class="size-pill" data-size="GG">GG</span>
+          <span class="size-pill" data-size="39">39</span>
+          <span class="size-pill" data-size="40">40</span>
+          <span class="size-pill" data-size="41">41</span>
+          <span class="size-pill" data-size="42">42</span>
+        </div>
+      </div>
+      <div class="filter-group">
+        <h4>Cor</h4>
+        <div class="swatches" id="colorFilter">
+          <span class="swatch" data-color="#111" style="background:#111" title="Preto"></span>
+          <span class="swatch" data-color="#fff" style="background:#fff" title="Branco"></span>
+          <span class="swatch" data-color="#c8202e" style="background:#c8202e" title="Vermelho"></span>
+          <span class="swatch" data-color="#0b1f4d" style="background:#0b1f4d" title="Azul"></span>
+          <span class="swatch" data-color="#0a3d2a" style="background:#0a3d2a" title="Verde"></span>
+          <span class="swatch" data-color="#c6a049" style="background:#c6a049" title="Dourado"></span>
+        </div>
+      </div>
+      <div class="filter-group" style="border-bottom:none">
+        <h4>Só com desconto</h4>
+        <label class="filter-opt"><input type="checkbox" id="fSale"> Mostrar apenas ofertas</label>
+        <label class="filter-opt"><input type="checkbox" id="fImport"> Apenas importados</label>
+      </div>
+    </aside>
+
+    <!-- Resultados -->
+    <div>
+      <div class="shop-toolbar">
+        <div class="count-txt"><b id="resCount">0</b> produtos encontrados</div>
+        <div style="display:flex;gap:12px;align-items:center">
+          <button class="btn btn--ghost filter-mobile-btn" id="filterMobileBtn" style="padding:10px 16px">Filtros</button>
+          <div class="sort-select">
+            Ordenar:
+            <select id="sortSel">
+              <option value="rel">Relevância</option>
+              <option value="low">Menor preço</option>
+              <option value="high">Maior preço</option>
+              <option value="off">Maior desconto</option>
+              <option value="rate">Mais bem avaliados</option>
+            </select>
+          </div>
+        </div>
+      </div>
+      <div class="chips-active" id="activeChips"></div>
+      <div class="prod-grid" id="catGrid"></div>
+      <div id="emptyState" style="display:none;text-align:center;padding:60px 0;color:var(--text-mute)">
+        <p style="font-family:var(--font-display);font-size:24px;color:var(--text)">Nada por aqui ainda</p>
+        <p style="margin-top:8px">Tente remover alguns filtros.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="site-footer">
+  <div class="wrap footer-top">
+    <div class="footer-brand">
+      <a class="brand" href="index.html"><img src="assets/logo.png" alt="Alencar Multimarcas"><span class="brand__name"><b>ALENCAR</b><small>MULTIMARCAS</small></span></a>
+      <p>Multimarcas premium desde 2019. Original e importado, selecionado peça por peça, com envio para todo o Brasil.</p>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/alencar.multimarcas99/" target="_blank" rel="noopener" class="js-ico-btn" data-ico="insta" aria-label="Instagram"></a>
+        <a href="https://wa.me/5511999999999" target="_blank" rel="noopener" class="js-ico-btn" data-ico="wa" aria-label="WhatsApp"></a>
+      </div>
+    </div>
+    <div class="footer-col"><h4>Comprar</h4><ul>
+      <li><a href="categoria.html?c=masculino">Masculino</a></li>
+      <li><a href="categoria.html?c=feminino">Feminino</a></li>
+      <li><a href="categoria.html?c=tenis">Tênis</a></li>
+      <li><a href="categoria.html?c=selecoes">Seleções</a></li>
+      <li><a href="categoria.html?c=importados">Importados</a></li>
+      <li><a href="categoria.html?c=kids">Kids</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Ajuda</h4><ul>
+      <li><a href="#">Como comprar</a></li>
+      <li><a href="#">Trocas e devoluções</a></li>
+      <li><a href="#">Prazo de entrega</a></li>
+      <li><a href="#">Tabela de medidas</a></li>
+      <li><a href="#">Rastrear pedido</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Contato</h4><ul class="footer-contact">
+      <li class="js-ico-foot" data-ico="pin"><span>Rua Vicente Savi, 3<br>Jd. São Luiz — São Paulo/SP</span></li>
+      <li class="js-ico-foot" data-ico="phone"><span>WhatsApp e atendimento<br>Seg a Sáb</span></li>
+      <li class="js-ico-foot" data-ico="clock"><span>Loja física e online<br>Pedidos 24h pelo site</span></li>
+    </ul></div>
+  </div>
+  <div class="wrap footer-bottom">
+    <small>© 2026 Alencar Multimarcas · CNPJ 00.000.000/0001-00 · Todos os direitos reservados</small>
+    <div class="pay-row">
+      <span class="pay-chip">PIX</span><span class="pay-chip">VISA</span><span class="pay-chip">MASTER</span><span class="pay-chip">ELO</span><span class="pay-chip">BOLETO</span>
+    </div>
+  </div>
+</footer>
+
+<div class="wa-float">
+  <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Vim%20pela%20loja%20e%20quero%20saber%20mais." target="_blank" rel="noopener" class="js-ico-wa"><span class="lbl">Fale conosco</span></a>
+</div>
+
+<div class="drawer-back" id="drawerBack"></div>
+<aside class="drawer" id="cartDrawer" aria-label="Sacola de compras">
+  <div class="drawer__head"><h3>Sua sacola</h3><button class="drawer__close" id="drawerClose" aria-label="Fechar"></button></div>
+  <div class="drawer__body" id="drawerBody"></div>
+  <div class="drawer__foot" id="drawerFoot"></div>
+</aside>
+
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu__head">
+    <a class="brand" href="index.html"><img src="assets/logo.png" alt=""><span class="brand__name"><b>ALENCAR</b><small>MULTIMARCAS</small></span></a>
+    <button class="drawer__close" id="mobileClose" style="color:#fff" aria-label="Fechar"></button>
+  </div>
+  <form class="m-search" onsubmit="return false"><span class="js-ico" data-ico="search"></span><input type="search" placeholder="Buscar..."></form>
+  <a class="m-link js-mobile-link" href="categoria.html?c=novidades">Novidades</a>
+  <a class="m-link js-mobile-link" href="categoria.html?c=masculino">Masculino</a>
+  <a class="m-link js-mobile-link" href="categoria.html?c=feminino">Feminino</a>
+  <a class="m-link js-mobile-link" href="categoria.html?c=tenis">Tênis</a>
+  <a class="m-link js-mobile-link" href="categoria.html?c=selecoes">Seleções</a>
+  <a class="m-link js-mobile-link" href="categoria.html?c=acessorios">Bonés &amp; Acessórios</a>
+  <a class="m-link js-mobile-link" href="categoria.html?c=importados">Importados</a>
+  <a class="m-link js-mobile-link" href="categoria.html?c=kids">Kids</a>
+</div>
+
+<script src="js/app.js"></script>
+<script>
+  // ícones do chrome
+  document.querySelectorAll('.js-ico').forEach(el => el.innerHTML = ICON[el.dataset.ico] || '');
+  document.querySelectorAll('.js-ico-btn').forEach(el => el.insertAdjacentHTML('afterbegin', ICON[el.dataset.ico] || ''));
+  document.querySelectorAll('.js-ico-tag').forEach(el => el.insertAdjacentHTML('afterbegin', ICON[el.dataset.ico] || ''));
+  document.querySelectorAll('.js-ico-foot').forEach(el => el.insertAdjacentHTML('afterbegin', ICON[el.dataset.ico] || ''));
+  document.querySelector('#menuToggle').innerHTML = ICON.menu;
+  document.querySelector('#drawerClose').innerHTML = ICON.close;
+  document.querySelector('#mobileClose').innerHTML = ICON.close;
+  document.querySelector('.js-ico-wa').insertAdjacentHTML('afterbegin', ICON.wa);
+  const annItems = [['','<b>Original &amp; Importado</b>'],['','Enviamos para <b>todo o Brasil</b>'],['','Até <b>10x sem juros</b>'],['','<b>+2.500 clientes</b> desde 2019'],['','<b>Troca garantida</b> em 7 dias']];
+  const annHTML = annItems.map(([i,t]) => `<span><span class="dot"></span> ${t}</span>`).join('');
+  document.getElementById('announceTrack').innerHTML = annHTML + annHTML;
+
+  // ---- estado de filtros ----
+  const META = {
+    novidades:{t:'Novidades',d:'As últimas peças que chegaram na loja — original e importado, prontas para envio.',f:p=>p.flags.includes('new')},
+    masculino:{t:'Masculino',d:'Eles usam Alencar: do básico premium ao streetwear importado.',f:p=>p.cat==='masculino'},
+    feminino:{t:'Feminino',d:'Elas usam Alencar: looks que vão do dia a dia à balada.',f:p=>p.cat==='feminino'},
+    tenis:{t:'Tênis',d:'Sneakers Nike, Lacoste e edições importadas — os modelos mais procurados.',f:p=>p.cat==='tenis'},
+    selecoes:{t:'Seleções & Times',d:'Camisas da Seleção Brasileira, retrôs históricos e clubes.',f:p=>p.cat==='selecoes'},
+    acessorios:{t:'Bonés & Acessórios',d:'Bonés Nike, New Era e acessórios para fechar o look.',f:p=>p.cat==='acessorios'},
+    importados:{t:'Importados',d:'Peças garimpadas no exterior. Estoque curto, edições limitadas.',f:p=>p.flags.includes('import')},
+    kids:{t:'Kids',d:'A turma da @alencar.kids também tem estilo — em breve mais novidades por aqui.',f:p=>false},
+    todos:{t:'Todos os produtos',d:'Toda a curadoria Alencar Multimarcas em um só lugar.',f:p=>true},
+  };
+  const params = new URLSearchParams(location.search);
+  const baseKey = params.get('c') && META[params.get('c')] ? params.get('c') : 'todos';
+  const base = META[baseKey];
+  document.getElementById('catTitle').textContent = base.t;
+  document.getElementById('crumbCat').textContent = base.t;
+  document.getElementById('catDesc').textContent = base.d;
+  document.title = base.t + ' — Alencar Multimarcas';
+
+  const state = { cats:new Set(), brands:new Set(), sizes:new Set(), colors:new Set(), sale:false, import:false, sort:'rel' };
+
+  function compute() {
+    let list = CATALOG.filter(base.f);
+    if (state.cats.size) list = list.filter(p => state.cats.has(p.cat));
+    if (state.brands.size) list = list.filter(p => state.brands.has(p.brand));
+    if (state.sizes.size) list = list.filter(p => p.sizes.some(s => state.sizes.has(s)));
+    if (state.colors.size) list = list.filter(p => p.colors.some(c => state.colors.has(c)));
+    if (state.sale) list = list.filter(p => p.was);
+    if (state.import) list = list.filter(p => p.flags.includes('import'));
+    const s = state.sort;
+    if (s==='low') list.sort((a,b)=>a.price-b.price);
+    else if (s==='high') list.sort((a,b)=>b.price-a.price);
+    else if (s==='off') list.sort((a,b)=>off(b)-off(a));
+    else if (s==='rate') list.sort((a,b)=>b.rate-a.rate);
+    return list;
+  }
+  function render() {
+    const list = compute();
+    document.getElementById('resCount').textContent = list.length;
+    const grid = document.getElementById('catGrid');
+    grid.innerHTML = list.map(productCard).join('');
+    document.getElementById('emptyState').style.display = list.length ? 'none' : 'block';
+    grid.style.display = list.length ? 'grid' : 'none';
+    renderChips();
+  }
+  function renderChips() {
+    const chips = [];
+    state.cats.forEach(v => chips.push(['cat',v,v]));
+    state.brands.forEach(v => chips.push(['brand',v,v]));
+    state.sizes.forEach(v => chips.push(['size','Tam '+v,v]));
+    state.colors.forEach(v => chips.push(['color','Cor',v]));
+    if (state.sale) chips.push(['sale','Em oferta','']);
+    if (state.import) chips.push(['import','Importados','']);
+    const el = document.getElementById('activeChips');
+    el.innerHTML = chips.map(([k,label,v]) => `<span class="chip-active">${label} <button onclick="clearChip('${k}','${v}')">${ICON.close.replace('20','14').replace('20','14')}</button></span>`).join('');
+  }
+  window.clearChip = (k,v) => {
+    if (k==='cat'){ state.cats.delete(v); document.querySelector(`.f-cat[value="${v}"]`).checked=false; }
+    if (k==='brand'){ state.brands.delete(v); document.querySelector(`.f-brand[value="${v}"]`).checked=false; }
+    if (k==='size'){ state.sizes.delete(v); document.querySelector(`.size-pill[data-size="${v}"]`)?.classList.remove('on'); }
+    if (k==='color'){ state.colors.delete(v); document.querySelector(`.swatch[data-color="${v}"]`)?.classList.remove('on'); }
+    if (k==='sale'){ state.sale=false; document.getElementById('fSale').checked=false; }
+    if (k==='import'){ state.import=false; document.getElementById('fImport').checked=false; }
+    render();
+  };
+
+  document.querySelectorAll('.f-cat').forEach(c => c.addEventListener('change', e => { e.target.checked ? state.cats.add(e.target.value) : state.cats.delete(e.target.value); render(); }));
+  document.querySelectorAll('.f-brand').forEach(c => c.addEventListener('change', e => { e.target.checked ? state.brands.add(e.target.value) : state.brands.delete(e.target.value); render(); }));
+  document.querySelectorAll('.size-pill').forEach(p => p.addEventListener('click', () => { p.classList.toggle('on'); p.classList.contains('on') ? state.sizes.add(p.dataset.size) : state.sizes.delete(p.dataset.size); render(); }));
+  document.querySelectorAll('.swatch').forEach(s => s.addEventListener('click', () => { s.classList.toggle('on'); s.classList.contains('on') ? state.colors.add(s.dataset.color) : state.colors.delete(s.dataset.color); render(); }));
+  document.getElementById('fSale').addEventListener('change', e => { state.sale = e.target.checked; render(); });
+  document.getElementById('fImport').addEventListener('change', e => { state.import = e.target.checked; render(); });
+  document.getElementById('sortSel').addEventListener('change', e => { state.sort = e.target.value; render(); });
+  document.getElementById('filterMobileBtn').addEventListener('click', () => { const f = document.getElementById('filters'); f.style.display = f.style.display==='block' ? 'none' : 'block'; });
+
+  render();
+</script>
+</body>
+</html>

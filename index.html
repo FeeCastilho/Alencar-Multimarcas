@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alencar Multimarcas — Original & Importado para todo o Brasil</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ===== Faixa superior ===== -->
+<div class="announce">
+  <div class="announce__track" id="announceTrack"></div>
+</div>
+
+<!-- ===== Header ===== -->
+<header class="site-header">
+  <div class="wrap header-main">
+    <div class="header-left">
+      <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Menu"></button>
+      <form class="header-search" onsubmit="return false">
+        <span class="js-ico" data-ico="search"></span>
+        <input type="search" placeholder="Buscar marca, produto, modelo...">
+      </form>
+    </div>
+    <a class="brand" href="index.html" aria-label="Alencar Multimarcas">
+      <img src="assets/logo.png" alt="Alencar Multimarcas">
+      <span class="brand__name"><b>ALENCAR</b><small>MULTIMARCAS</small></span>
+    </a>
+    <div class="header-actions">
+      <a class="icon-btn js-ico-btn" data-ico="user" href="#" aria-label="Conta"><span class="lbl-hide"></span></a>
+      <a class="icon-btn js-ico-btn" data-ico="heart" href="#" aria-label="Favoritos"></a>
+      <button class="icon-btn js-cart-open js-ico-btn" data-ico="bag" aria-label="Sacola"><span class="badge js-cart-count">0</span></button>
+    </div>
+  </div>
+  <nav class="nav-bar">
+    <div class="wrap nav-row">
+      <a href="categoria.html?c=novidades" class="hot">Novidades</a>
+      <a href="categoria.html?c=masculino">Masculino</a>
+      <a href="categoria.html?c=feminino">Feminino</a>
+      <a href="categoria.html?c=tenis">Tênis</a>
+      <a href="categoria.html?c=selecoes">Seleções</a>
+      <a href="categoria.html?c=acessorios">Bonés &amp; Acessórios</a>
+      <a href="categoria.html?c=importados" class="hot">Importados</a>
+      <a href="categoria.html?c=kids">Kids</a>
+      <span class="nav-spacer"></span>
+      <span class="nav-tag js-ico-tag" data-ico="truck">Frete para <b>todo o Brasil</b></span>
+    </div>
+  </nav>
+</header>
+
+<!-- ===== Hero ===== -->
+<section class="hero">
+  <div class="hero__glow"></div>
+  <div class="hero__grid">
+    <div class="hero__copy">
+      <span class="eyebrow eyebrow--gold">Coleção 2026 · Original &amp; Importado</span>
+      <h1>O <em>estilo</em> que veste<br>quem <span class="red">se destaca</span>.</h1>
+      <p class="hero__sub">Multimarcas premium desde 2019. Nike, Lacoste, Zara, seleções e os importados que você não acha em qualquer lugar — selecionados peça por peça.</p>
+      <div class="hero__cta">
+        <a href="categoria.html?c=novidades" class="btn btn--gold btn--lg">Ver novidades <span class="js-ico" data-ico="arrow"></span></a>
+        <a href="categoria.html?c=importados" class="btn btn--ghost-light btn--lg">Importados</a>
+      </div>
+      <div class="hero__stats">
+        <div><b>2.5k+</b><span>Clientes</span></div>
+        <div><b>+6 anos</b><span>De loja</span></div>
+        <div><b>BR</b><span>Entrega nacional</span></div>
+      </div>
+    </div>
+    <div class="hero__media">
+      <div class="ph"><div class="ph__big"><span class="name serif">Editorial de capa</span><span class="mono">foto lifestyle · modelo vestindo look</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Benefícios ===== -->
+<section class="perks">
+  <div class="wrap perks__row">
+    <div class="perk js-ico-perk" data-ico="globe"><div><b>Original &amp; Importado</b><span>Curadoria de peças autênticas</span></div></div>
+    <div class="perk js-ico-perk" data-ico="truck"><div><b>Enviamos para todo o Brasil</b><span>Frete grátis acima de R$ 399</span></div></div>
+    <div class="perk js-ico-perk" data-ico="card"><div><b>Até 10x sem juros</b><span>Pix, cartão e boleto</span></div></div>
+    <div class="perk js-ico-perk" data-ico="ret"><div><b>Troca garantida</b><span>7 dias para trocar ou devolver</span></div></div>
+  </div>
+</section>
+
+<!-- ===== Categorias ===== -->
+<section class="section wrap">
+  <div class="section-head reveal">
+    <div>
+      <span class="eyebrow">Navegue por</span>
+      <h2>Categorias em destaque</h2>
+    </div>
+    <a href="categoria.html" class="link-more">Ver tudo <span class="js-ico" data-ico="arrow"></span></a>
+  </div>
+  <div class="cat-grid reveal">
+    <a class="cat-card tall" href="categoria.html?c=masculino">
+      <div class="ph"><div class="ph__big"><span class="name serif">Eles Usam</span></div></div>
+      <div class="cat-card__body"><h3>Masculino</h3><span>Ver coleção <span class="js-ico" data-ico="arrow"></span></span></div>
+    </a>
+    <a class="cat-card wide" href="categoria.html?c=tenis">
+      <div class="ph"><div class="ph__big"><span class="name serif">Sneakers</span></div></div>
+      <div class="cat-card__body"><h3>Tênis</h3><span>Nike · Lacoste · importados</span></div>
+    </a>
+    <a class="cat-card" href="categoria.html?c=acessorios">
+      <div class="ph"><div class="ph__big"><span class="name serif">Bonés</span></div></div>
+      <div class="cat-card__body"><h3>Acessórios</h3><span>Ver tudo <span class="js-ico" data-ico="arrow"></span></span></div>
+    </a>
+    <a class="cat-card" href="categoria.html?c=feminino">
+      <div class="ph"><div class="ph__big"><span class="name serif">Elas Usam</span></div></div>
+      <div class="cat-card__body"><h3>Feminino</h3><span>Ver coleção <span class="js-ico" data-ico="arrow"></span></span></div>
+    </a>
+    <a class="cat-card wide" href="categoria.html?c=selecoes">
+      <div class="ph"><div class="ph__big"><span class="name serif">Seleções &amp; Times</span></div></div>
+      <div class="cat-card__body"><h3>Camisas de Futebol</h3><span>Brasil, retrôs e clubes</span></div>
+    </a>
+  </div>
+</section>
+
+<!-- ===== Mais vendidos ===== -->
+<section class="section wrap" style="padding-top:0">
+  <div class="section-head reveal">
+    <div>
+      <span class="eyebrow">Os queridinhos</span>
+      <h2>Mais vendidos</h2>
+    </div>
+    <a href="categoria.html" class="link-more">Ver todos <span class="js-ico" data-ico="arrow"></span></a>
+  </div>
+  <div class="prod-grid reveal" id="bestSellers"></div>
+</section>
+
+<!-- ===== Banner importados ===== -->
+<section class="section wrap" style="padding-top:0">
+  <div class="banner reveal">
+    <div class="banner__grid">
+      <div class="banner__copy">
+        <span class="eyebrow eyebrow--gold">Drop importado</span>
+        <h2>Peças que <em>ninguém</em><br>tem na sua cidade.</h2>
+        <p>Garimpamos lançamentos e edições limitadas direto do exterior. Estoque curto, saída rápida — quando esgota, acabou.</p>
+        <div style="margin-top:30px"><a href="categoria.html?c=importados" class="btn btn--gold btn--lg">Explorar importados <span class="js-ico" data-ico="arrow"></span></a></div>
+      </div>
+      <div class="banner__media">
+        <div class="ph"><div class="ph__big"><span class="name serif">Lookbook importados</span><span class="mono">foto editorial · drop limitado</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Marcas ===== -->
+<section class="brands">
+  <div class="wrap brands__row reveal">
+    <span>Nike</span><span>Lacoste</span><span>Zara</span><span>New Era</span><span>CBF</span><span>Adidas</span><span>Tommy</span>
+  </div>
+</section>
+
+<!-- ===== Editorial / Coleções ===== -->
+<section class="section editorial">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow eyebrow--gold">Coleções</span>
+        <h2 style="color:#fff">Selecionados da casa</h2>
+      </div>
+    </div>
+    <div class="editorial__grid reveal">
+      <a class="edi-card" href="categoria.html?c=selecoes">
+        <div class="ph"><div class="ph__big"><span class="name serif">Verde e Amarelo</span></div></div>
+        <div class="edi-card__body"><h3>Seleção</h3><p>Camisas oficiais, torcedor e retrôs históricos.</p></div>
+      </a>
+      <a class="edi-card" href="categoria.html?c=feminino">
+        <div class="ph"><div class="ph__big"><span class="name serif">Elas Usam</span></div></div>
+        <div class="edi-card__body"><h3>Feminino</h3><p>Do básico premium ao look de balada.</p></div>
+      </a>
+      <a class="edi-card" href="categoria.html?c=tenis">
+        <div class="ph"><div class="ph__big"><span class="name serif">Hype</span></div></div>
+        <div class="edi-card__body"><h3>Sneakers</h3><p>Os modelos mais procurados, prontos para envio.</p></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Novidades ===== -->
+<section class="section wrap">
+  <div class="section-head reveal">
+    <div>
+      <span class="eyebrow">Acabou de chegar</span>
+      <h2>Novidades da semana</h2>
+    </div>
+    <a href="categoria.html?c=novidades" class="link-more">Ver novidades <span class="js-ico" data-ico="arrow"></span></a>
+  </div>
+  <div class="prod-grid reveal" id="newArrivals"></div>
+</section>
+
+<!-- ===== Instagram ===== -->
+<section class="section wrap" style="padding-top:0">
+  <div class="section-head reveal">
+    <div>
+      <span class="eyebrow">@alencar.multimarcas99</span>
+      <h2>Marque a gente no Instagram</h2>
+    </div>
+    <a href="https://www.instagram.com/alencar.multimarcas99/" target="_blank" rel="noopener" class="link-more">Seguir <span class="js-ico" data-ico="arrow"></span></a>
+  </div>
+  <div class="insta-grid reveal" id="instaGrid"></div>
+</section>
+
+<!-- ===== Newsletter / Cupom ===== -->
+<section class="section wrap" style="padding-top:0">
+  <div class="newsletter reveal">
+    <div class="newsletter__inner">
+      <div>
+        <span class="eyebrow eyebrow--gold">Primeira compra</span>
+        <h2>Ganhe <em>10% OFF</em> na sua estreia.</h2>
+        <p>Cadastre seu e-mail e receba o cupom de boas-vindas, além de avisos de drops e promoções relâmpago.</p>
+      </div>
+      <div>
+        <form class="coupon-form" id="couponForm">
+          <input type="email" placeholder="seu@email.com" required>
+          <button type="submit" class="btn btn--gold">Quero meu cupom</button>
+        </form>
+        <p class="coupon-note" id="couponNote">Sem spam. Só novidade boa.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="site-footer">
+  <div class="wrap footer-top">
+    <div class="footer-brand">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.png" alt="Alencar Multimarcas">
+        <span class="brand__name"><b>ALENCAR</b><small>MULTIMARCAS</small></span>
+      </a>
+      <p>Multimarcas premium desde 2019. Original e importado, selecionado peça por peça, com envio para todo o Brasil.</p>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/alencar.multimarcas99/" target="_blank" rel="noopener" class="js-ico-btn" data-ico="insta" aria-label="Instagram"></a>
+        <a href="https://wa.me/5511999999999" target="_blank" rel="noopener" class="js-ico-btn" data-ico="wa" aria-label="WhatsApp"></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Comprar</h4>
+      <ul>
+        <li><a href="categoria.html?c=masculino">Masculino</a></li>
+        <li><a href="categoria.html?c=feminino">Feminino</a></li>
+        <li><a href="categoria.html?c=tenis">Tênis</a></li>
+        <li><a href="categoria.html?c=selecoes">Seleções</a></li>
+        <li><a href="categoria.html?c=importados">Importados</a></li>
+        <li><a href="categoria.html?c=kids">Kids</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Ajuda</h4>
+      <ul>
+        <li><a href="#">Como comprar</a></li>
+        <li><a href="#">Trocas e devoluções</a></li>
+        <li><a href="#">Prazo de entrega</a></li>
+        <li><a href="#">Tabela de medidas</a></li>
+        <li><a href="#">Rastrear pedido</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contato</h4>
+      <ul class="footer-contact">
+        <li class="js-ico-foot" data-ico="pin"><span>Rua Vicente Savi, 3<br>Jd. São Luiz — São Paulo/SP</span></li>
+        <li class="js-ico-foot" data-ico="phone"><span>WhatsApp e atendimento<br>Seg a Sáb</span></li>
+        <li class="js-ico-foot" data-ico="clock"><span>Loja física e online<br>Pedidos 24h pelo site</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <small>© 2026 Alencar Multimarcas · CNPJ 00.000.000/0001-00 · Todos os direitos reservados</small>
+    <div class="pay-row">
+      <span class="pay-chip">PIX</span>
+      <span class="pay-chip">VISA</span>
+      <span class="pay-chip">MASTER</span>
+      <span class="pay-chip">ELO</span>
+      <span class="pay-chip">BOLETO</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== WhatsApp flutuante ===== -->
+<div class="wa-float">
+  <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Vim%20pela%20loja%20e%20quero%20saber%20mais." target="_blank" rel="noopener" class="js-ico-wa">
+    <span class="lbl">Fale conosco</span>
+  </a>
+</div>
+
+<!-- ===== Drawer carrinho ===== -->
+<div class="drawer-back" id="drawerBack"></div>
+<aside class="drawer" id="cartDrawer" aria-label="Sacola de compras">
+  <div class="drawer__head">
+    <h3>Sua sacola</h3>
+    <button class="drawer__close" id="drawerClose" aria-label="Fechar"></button>
+  </div>
+  <div class="drawer__body" id="drawerBody"></div>
+  <div class="drawer__foot" id="drawerFoot"></div>
+</aside>
+
+<!-- ===== Menu mobile ===== -->
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu__head">
+    <a class="brand" href="index.html"><img src="assets/logo.png" alt=""><span class="brand__name"><b>ALENCAR</b><small>MULTIMARCAS</small></span></a>
+    <button class="drawer__close" id="mobileClose" style="color:#fff" aria-label="Fechar"></button>
+  </div>
+  <form class="m-search" onsubmit="return false"><span class="js-ico" data-ico="search"></span><input type="search" placeholder="Buscar..."></form>
+  <a class="m-link js-mobile-link" href="categoria.html?c=novidades">Novidades</a>
+  <a class="m-link js-mobile-link" href="categoria.html?c=masculino">Masculino</a>
+  <a class="m-link js-mobile-link" href="categoria.html?c=feminino">Feminino</a>
+  <a class="m-link js-mobile-link" href="categoria.html?c=tenis">Tênis</a>
+  <a class="m-link js-mobile-link" href="categoria.html?c=selecoes">Seleções</a>
+  <a class="m-link js-mobile-link" href="categoria.html?c=acessorios">Bonés &amp; Acessórios</a>
+  <a class="m-link js-mobile-link" href="categoria.html?c=importados">Importados</a>
+  <a class="m-link js-mobile-link" href="categoria.html?c=kids">Kids</a>
+</div>
+
+<script src="js/app.js"></script>
+<script>
+  // ícones
+  document.querySelectorAll('.js-ico').forEach(el => el.innerHTML = ICON[el.dataset.ico] || '');
+  document.querySelectorAll('.js-ico-btn').forEach(el => el.insertAdjacentHTML('afterbegin', ICON[el.dataset.ico] || ''));
+  document.querySelectorAll('.js-ico-perk, .js-ico-tag').forEach(el => el.insertAdjacentHTML('afterbegin', ICON[el.dataset.ico] || ''));
+  document.querySelectorAll('.js-ico-foot').forEach(el => el.insertAdjacentHTML('afterbegin', ICON[el.dataset.ico] || ''));
+  document.querySelector('#menuToggle').innerHTML = ICON.menu;
+  document.querySelector('#drawerClose').innerHTML = ICON.close;
+  document.querySelector('#mobileClose').innerHTML = ICON.close;
+  document.querySelector('.js-ico-wa').insertAdjacentHTML('afterbegin', ICON.wa);
+
+  // faixa marquee (duplicada para loop contínuo)
+  const annItems = [
+    ['globe','<b>Original &amp; Importado</b> — curadoria autêntica'],
+    ['truck','Enviamos para <b>todo o Brasil</b>'],
+    ['card','Até <b>10x sem juros</b> no cartão'],
+    ['star','<b>+2.500 clientes</b> desde 2019'],
+    ['ret','<b>Troca garantida</b> em 7 dias'],
+  ];
+  const annHTML = annItems.map(([i,t]) => `<span><span class="dot"></span> ${t}</span>`).join('');
+  document.getElementById('announceTrack').innerHTML = annHTML + annHTML;
+
+  // grids
+  renderGrid('#bestSellers', CATALOG.filter(p => p.rate >= 4.8).slice(0, 4));
+  renderGrid('#newArrivals', CATALOG.filter(p => p.flags.includes('new')).slice(0, 4));
+
+  // instagram
+  const igNames = ['Look do dia','Drop importado','Seleção','Nos pés','Vitrine','Cliente Alencar'];
+  document.getElementById('instaGrid').innerHTML = igNames.map(n =>
+    `<a class="insta-cell" href="https://www.instagram.com/alencar.multimarcas99/" target="_blank" rel="noopener">${phMarkup(n)}<span class="ig">${ICON.insta}</span></a>`).join('');
+</script>
+</body>
+</html>
